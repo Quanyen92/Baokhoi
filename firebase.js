@@ -2,9 +2,18 @@ import { initializeApp } from 'firebase/app'
 import { getAuth } from 'firebase/auth'
 import { getFirestore } from 'firebase/firestore'
 
-export const FIREBASE_CONFIG = {
-  apiKey: 'DÁN_API_KEY', authDomain: 'quandeptrai-92ba6.firebaseapp.com',
-  projectId: 'quandeptrai-92ba6', appId: 'DÁN_APP_ID' }
-const app = initializeApp(FIREBASE_CONFIG)
+// DÁN firebaseConfig Ở DƯỚI DÒNG NÀY
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyAsXFkj99yc7jH273PgOgPnwQUp2yTDFQY",
+  authDomain: "quandeptrai-92ba6.firebaseapp.com",
+  projectId: "quandeptrai-92ba6",
+  storageBucket: "quandeptrai-92ba6.firebasestorage.app",
+  messagingSenderId: "1054793282082",
+  appId: "1:1054793282082:web:0c521d89ca7cbcaab0d07b",
+  measurementId: "G-D7CK79EYCP"
+};
+
+const app = initializeApp(firebaseConfig)
 export const auth = getAuth(app)
 export const db = getFirestore(app)
